@@ -1,3 +1,1 @@
-python-telegram-bot
-httpx
-python-dotenv
+python-telegram-bot[webhooks]>=21,<23
